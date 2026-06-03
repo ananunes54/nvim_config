@@ -1,5 +1,4 @@
 require("ana.remap")
-require("ana.lazy.lazy")
-vim.opt.clipboard = "unnamedplus"
-vim.opt.relativenumber = true
+require("ana.config.lazy")
+require("ana.config.options")
 
