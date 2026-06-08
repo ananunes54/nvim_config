@@ -1,4 +1,6 @@
 require("ana.remap")
 require("ana.config.lazy")
 require("ana.config.options")
-
+require("ana.plugins.lsp")
+require("ana.lsp")
+require("ana.plugins.treesitter")
