@@ -18,6 +18,9 @@ return {
                         luasnip.lsp_expand(args.body)
                     end,
                 },
+                experimental = {
+                    ghost_text = false,
+                },
                 mapping = cmp.mapping.preset.insert({
                     ["<C-Space>"] = cmp.mapping.complete(),
                     ["<C-e>"]     = cmp.mapping.abort(),

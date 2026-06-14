@@ -1,5 +1,6 @@
 vim.lsp.config( "clangd", {
     cmd = { "clangd",
+    "--enable-config",
     "--query-driver=/usr/bin/cc,/usr/bin/c++",
     "--all-scopes-completion=false",
     "--completion-style=bundled",
