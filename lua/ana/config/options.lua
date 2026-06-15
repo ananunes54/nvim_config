@@ -41,7 +41,8 @@ vim.opt.undofile = true
 vim.opt.scrolloff = 10
 
 -- adiciona coluna para sinais
-vim.opt.signcolumn = "number"
+vim.opt.signcolumn = "auto"
+vim.api.nvim_set_hl(0, "SignColumn", { bg = "none" })
 
 --desativa a barra de comandos visivel
 vim.opt.cmdheight = 0
